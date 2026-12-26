@@ -1,214 +1,92 @@
-<div align="center">
-  
-# 👨‍💻 Hi, I'm Taksh Gandhi
+# Taksh Gandhi
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=600&lines=Backend+Developer+%7C+Cybersecurity+Enthusiast;Building+Scalable+%26+Secure+Systems;Always+Learning%2C+Always+Growing" alt="Typing SVG" />
+**Backend & Cloud Engineer · AI Agents, Data Engineering and API Integrations**
 
-[![LinkedIn](https://img.shields.io/badge/-Connect-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/taksh-gandhi-4136222b7)
-[![Email](https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:takshgandhi1507@gmail.com)
-[![GitHub](https://img.shields.io/badge/-Follow-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/taksh1507)
-[![Instagram](https://img.shields.io/badge/-Connect-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/taksh_1507)
+I build backend services, serverless APIs and data pipelines that connect business systems, cut manual work and turn scattered data into something teams can act on.
 
-<img src="https://komarev.com/ghpvc/?username=taksh1507&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile views" />
+Mumbai, India · [LinkedIn](https://www.linkedin.com/in/taksh-gandhi-4136222b7) · [Email](mailto:takshgandhi1507@gmail.com)
 
-</div>
+## About
 
----
+I work on AWS backends and advertising technology as a Software Engineer Intern, alongside a B.E. in Information Technology at St. Francis Institute of Technology (expected 2027). I'm most interested in access control, unreliable third-party data, and making AI output safe to use in real workflows.
 
-## 🚀 About Me
+## Experience
 
-```python
-class Taksh:
-    def __init__(self):
-        self.name = "Taksh Gandhi"
-        self.role = "Backend Developer & Cybersecurity Enthusiast"
-        self.education = "3rd Year IT Engineering Student"
-        self.location = "India"
-        self.interests = ["Backend Development", "Cybersecurity", "Cloud Architecture"]
-        
-    def say_hi(self):
-        print("Thanks for visiting! Let's build something amazing together!")
+### Software Engineer Intern, Farina LLC
 
-me = Taksh()
-me.say_hi()
-```
+Remote · January 2026 – Present
 
-🎓 Currently pursuing **Bachelor's in Information Technology** (3rd Year)  
-💡 Passionate about building **robust backend systems** and exploring **cybersecurity**  
-🔭 Working on **scalable applications** and **security-focused projects**  
-🌱 Currently learning **Advanced DSA**, **System Design**, and **Penetration Testing**  
-⚡ Fun fact: I debug with coffee and secure systems for fun!
+- **Backend:** develop serverless REST APIs with AWS Lambda, API Gateway and DynamoDB.
+- **Access control:** implement authentication with Cognito and authorization with Amazon Verified Permissions.
+- **Integrations:** connect Google, Meta and Reddit Ads for campaign management and publishing.
+- **Analytics:** track and analyse advertising performance across platforms.
+- **AI workflows:** build agent workflows that automate steps in ad creation and marketing data analysis.
+- **R&D:** explore agent orchestration, memory, validation and guardrails for these workflows.
 
----
+## What I Build
 
-## 🧠 Impact & Achievements
+- **Backend engineering:** APIs with role-based access, background jobs and tested business rules.
+- **Cloud and DevOps:** serverless services, infrastructure as code and CI/CD pipelines.
+- **AI agents and automation:** LLM workflows for advertising and marketing data.
+- **Data engineering:** ingestion, validation and analytics-ready tables.
+- **API and ad-tech integrations:** publishing and reporting across third-party platforms.
+- **Full-stack development:** React and Next.js dashboards on Python or Node.js services.
 
-- 🚀 Built scalable backend systems handling real-time workflows  
-- 🤖 Developed AI-powered applications solving real-world problems  
-- 🔐 Implemented secure authentication & role-based access systems  
-- 📈 Optimized APIs and database queries for performance
+## Featured Projects
 
----
+### [JobMarket Lakehouse](https://github.com/taksh1507/jobmarket-lakehouse-starter) · [Live dashboard](https://taksh1507.github.io/jobmarket-lakehouse-starter/)
 
-## 🛠️ Tech Arsenal
+Combines job postings from separate recruitment APIs into one dataset for hiring, skills and salary analysis. Bronze, Silver and Gold layers handle validation, deduplication and Iceberg tables on AWS.
 
-<div align="center">
+**Stack:** Python, Apache Iceberg, S3, Glue, Athena, Terraform, FastAPI, React
 
-### Languages & Frameworks
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=for-the-badge&logo=dotnet&logoColor=white)
+### [OpsMind AI](https://github.com/taksh1507/OpsMind-AI-Restaurant-Operations-Intelligence-System)
 
-### Web Technologies
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
+Gives restaurant operators one place for orders, sales, feedback and revenue forecasts. Data access is scoped per restaurant and staff role, and forecasts are backtested against a naive baseline.
 
-### Databases
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
-![MSSQL](https://img.shields.io/badge/Microsoft%20SQL%20Server-CC2927?style=for-the-badge&logo=microsoft%20sql%20server&logoColor=white)
+**Stack:** FastAPI, PostgreSQL, Redis, XGBoost, scikit-learn, Next.js, Docker
 
-### DevOps & Tools
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Windows](https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
+### [Nightwatch](https://github.com/taksh1507/Nightwatch) · [Live console](https://nightwatch-deploy.vercel.app)
 
-### Specializations & Learning Path
-![DSA](https://img.shields.io/badge/Data%20Structures-FF6F00?style=for-the-badge&logo=datacamp&logoColor=white)
-![Cybersecurity](https://img.shields.io/badge/Cybersecurity-00979D?style=for-the-badge&logo=hackaday&logoColor=white)
-![API Development](https://img.shields.io/badge/API%20Development-009688?style=for-the-badge&logo=fastapi&logoColor=white)
+Reconstructs reliable network history from duplicated, late and incomplete telecom readings. Parallel ingestion, deterministic deduplication and incident detection run over a 48-hour replay.
 
-### Gen AI Tools
-![ChatGPT](https://img.shields.io/badge/ChatGPT-74aa9c?style=for-the-badge&logo=openai&logoColor=white)
-![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=for-the-badge&logo=github&logoColor=white)
-![Google Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=google&logoColor=white)
+**Stack:** Python, FastAPI, SQLite, React, ECharts
 
-</div>
+### [CreditTwin](https://github.com/taksh1507/credittwin) · [Live app](https://credittwin.vercel.app/)
 
----
+Tests a credit card payment plan before any money is committed. A deterministic engine checks due dates and cash reserves, then finds the smallest fix for an unsafe plan. The demo uses fictional data.
 
-## 🏗️ System Design Focus
+**Stack:** TypeScript, Next.js, PostgreSQL, Prisma, Playwright
 
-- 🔹 Scalable microservices architecture  
-- 🔹 JWT-based authentication systems  
-- 🔹 Async task handling (queues & schedulers)  
-- 🔹 Database optimization & indexing
+### [Secret Guard](https://github.com/taksh1507/secret-guard) · [PyPI](https://pypi.org/project/secret-guard-scan/)
 
+Catches hardcoded credentials before they reach Git history. A zero-dependency scanner combines pattern rules with entropy detection, and runs as a CLI, pre-commit hook or GitHub Action.
 
-## 🚧 Currently Building
+**Stack:** Python, GitHub Actions, Docker
 
-- 🧠 AI-powered productivity systems  
-- 🔔 Smart deadline & automation platform  
-- 🔐 Secure backend architectures
----
+### [LegalEase AI](https://github.com/taksh1507/LegalEaseAI)
 
-## GitHub Insights & Metrics
+Explains contracts clause by clause and answers follow-up questions. The API rejects AI analysis that quotes text not found in the source document.
 
-<div align="center">
+**Stack:** Node.js, Express.js, PostgreSQL, React, OpenRouter
 
-<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=taksh1507&theme=radical" width="100%"/>
-<img
-  src="https://streak-stats.demolab.com?user=taksh1507&theme=radical&hide_border=true"
-  width="100%"
-/>
+## Technology
 
-<table>
-  <tr>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=taksh1507&theme=radical" alt="Repos per Language"/></td>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=taksh1507&theme=radical" alt="Most Commit Language"/></td>
-  </tr>
-  <tr>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=taksh1507&theme=radical" alt="Stats"/></td>
-    <td><img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=taksh1507&theme=radical" alt="Productive Time"/></td>
-  </tr>
-</table>
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | Python, TypeScript, JavaScript, Java, SQL |
+| **Backend** | FastAPI, Flask, Node.js, Express.js |
+| **Frontend** | React, Next.js, Tailwind CSS |
+| **AWS** | Lambda, API Gateway, DynamoDB, Cognito, Verified Permissions, S3, Glue, Athena, IAM, EC2 |
+| **Infrastructure** | Docker, Terraform, GitHub Actions |
+| **Databases** | PostgreSQL, MongoDB, MySQL, Redis |
+| **AI and automation** | LLM integrations, agent workflows, scikit-learn, XGBoost, n8n |
+| **Data** | ETL pipelines, Apache Iceberg, data validation, quality monitoring |
 
-<img src="https://github-readme-stats-sigma-woad-34.vercel.app/api/wakatime?username=taksh_1507&theme=radical&hide_border=true&layout=compact"/>
-</div>
+## Availability
 
----
+Open to software engineering roles, backend and cloud projects, AI integration and automation work, and freelance collaborations with teams in India and abroad.
 
+## Contact
 
-## 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=taksh1507&theme=react-dark&hide_border=true&area=true" width="100%"/>
-
-</div>
-
----
-
-## 📚 Latest Skills & Certifications
-
-<div align="center">
-
-| Domain | Skills |
-|--------|--------|
-| **Backend** | Node.js, Express.js, RESTful APIs, Microservices, Authentication, Authorization |
-| **Frontend** | React.js, HTML5, CSS3, JavaScript, Responsive Design |
-| **Security** | CTF Challenges, Vulnerability Scanning, Penetration Testing |
-| **Database** | MySQL, PostgreSQL, MSSQL, Query Optimization, Indexing, Stored Procedures |
-| **DSA** | Trees, Graphs, Dynamic Programming, Greedy Algorithms |
-| **Gen AI** | ChatGPT, GitHub Copilot, Google Gemini, Prompt Engineering |
-| **Tools** | Git Workflows, CI/CD Basics, Docker (Learning) |
-
-</div>
-
-
-
-## 💡 Random Dev Quote
-
-<div align="center">
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=radical)
-
-</div>
-
----
-
-## 🤝 Let's Collaborate!
-
-<div align="center">
-
-I'm always interested in collaborating on:
-- 🔧 **Backend Projects** - APIs, Microservices, System Design
-- 🔒 **Security Tools** - Vulnerability scanners, Security automation
-- 📚 **Open Source** - Contributing to meaningful projects
-- 💡 **Innovative Ideas** - Let's build something amazing!
-
-### 📬 Reach Out
-
-<p align="center">
-  <a href="https://www.linkedin.com/in/taksh-gandhi-4136222b7" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
-  </a>
-  <a href="mailto:takshgandhi1507@gmail.com" target="_blank">
-    <img src="https://img.shields.io/badge/-Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/>
-  </a>
-  <a href="https://github.com/taksh1507" target="_blank">
-    <img src="https://img.shields.io/badge/-GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  </a>
-  <a href="https://www.instagram.com/taksh_1507" target="_blank">
-    <img src="https://img.shields.io/badge/-Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/>
-  </a>
-</p>
-
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&height=100&section=footer"/>
-
-<p align="center">
-  <img src="https://forthebadge.com/images/badges/built-with-love.svg"/>
-  <img src="https://forthebadge.com/images/badges/powered-by-coffee.svg"/>
-</p>
-
-<p align="center">⭐️ From <a href="https://github.com/taksh1507">taksh1507</a> with 💙</p>
-
-</div>
+Email [takshgandhi1507@gmail.com](mailto:takshgandhi1507@gmail.com) or message me on [LinkedIn](https://www.linkedin.com/in/taksh-gandhi-4136222b7).
