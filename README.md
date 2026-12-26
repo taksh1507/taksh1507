@@ -120,7 +120,7 @@ I work on AWS backends and advertising technology as a Software Engineer Intern,
 
 ### JobMarket Lakehouse
 
-<a href="https://taksh1507.github.io/jobmarket-lakehouse-starter/"><img align="right" width="400" src="assets/projects/jobmarket-lakehouse.webp" alt="JobMarket Lakehouse dashboard showing synthetic demo data"></a>
+<a href="https://taksh1507.github.io/jobmarket-lakehouse-starter/"><img align="right" width="340" src="assets/projects/jobmarket-lakehouse.webp" alt="JobMarket Lakehouse dashboard showing synthetic demo data"></a>
 
 Combines job postings from separate recruitment APIs into one dataset for hiring, skills and salary analysis. Bronze, Silver and Gold layers handle validation, deduplication and Iceberg tables on AWS.
 
@@ -136,16 +136,16 @@ Combines job postings from separate recruitment APIs into one dataset for hiring
 </p>
 
 <p>
-<a href="https://taksh1507.github.io/jobmarket-lakehouse-starter/"><img src="assets/links/live-demo.svg" height="30" alt="JobMarket Lakehouse live demo"></a>
-<a href="https://github.com/taksh1507/jobmarket-lakehouse-starter"><img src="assets/links/repository.svg" height="30" alt="JobMarket Lakehouse repository"></a>
-<a href="https://github.com/taksh1507/jobmarket-lakehouse-starter/actions/workflows/ci.yml"><img src="https://github.com/taksh1507/jobmarket-lakehouse-starter/actions/workflows/ci.yml/badge.svg" alt="JobMarket Lakehouse build status"></a><br><sub>Screenshot uses synthetic demo data.</sub>
+<a href="https://taksh1507.github.io/jobmarket-lakehouse-starter/"><img src="assets/links/live-demo.svg" height="30" align="middle" alt="JobMarket Lakehouse live demo"></a>
+<a href="https://github.com/taksh1507/jobmarket-lakehouse-starter"><img src="assets/links/repository.svg" height="30" align="middle" alt="JobMarket Lakehouse repository"></a>
+<a href="https://github.com/taksh1507/jobmarket-lakehouse-starter/actions/workflows/ci.yml"><img src="https://github.com/taksh1507/jobmarket-lakehouse-starter/actions/workflows/ci.yml/badge.svg" align="middle" alt="JobMarket Lakehouse build status"></a><br><sub>Screenshot uses synthetic demo data.</sub>
 </p>
 
 <br clear="both">
 
 ### OpsMind AI
 
-<a href="https://github.com/taksh1507/OpsMind-AI-Restaurant-Operations-Intelligence-System"><img align="right" width="400" src="assets/projects/opsmind-ai.webp" alt="OpsMind AI operations analytics screen with demo data"></a>
+<a href="https://github.com/taksh1507/OpsMind-AI-Restaurant-Operations-Intelligence-System"><img align="right" width="340" src="assets/projects/opsmind-ai.webp" alt="OpsMind AI operations analytics screen with demo data"></a>
 
 Gives restaurant operators one place for orders, sales, feedback and revenue forecasts. Data access is scoped per restaurant and staff role, and forecasts are backtested against a naive baseline.
 
@@ -160,15 +160,15 @@ Gives restaurant operators one place for orders, sales, feedback and revenue for
 </p>
 
 <p>
-<a href="https://github.com/taksh1507/OpsMind-AI-Restaurant-Operations-Intelligence-System"><img src="assets/links/repository.svg" height="30" alt="OpsMind AI repository"></a>
-<a href="https://github.com/taksh1507/OpsMind-AI-Restaurant-Operations-Intelligence-System/actions/workflows/ci.yml"><img src="https://github.com/taksh1507/OpsMind-AI-Restaurant-Operations-Intelligence-System/actions/workflows/ci.yml/badge.svg" alt="OpsMind AI build status"></a>
+<a href="https://github.com/taksh1507/OpsMind-AI-Restaurant-Operations-Intelligence-System"><img src="assets/links/repository.svg" height="30" align="middle" alt="OpsMind AI repository"></a>
+<a href="https://github.com/taksh1507/OpsMind-AI-Restaurant-Operations-Intelligence-System/actions/workflows/ci.yml"><img src="https://github.com/taksh1507/OpsMind-AI-Restaurant-Operations-Intelligence-System/actions/workflows/ci.yml/badge.svg" align="middle" alt="OpsMind AI build status"></a>
 </p>
 
 <br clear="both">
 
 ### Nightwatch
 
-<a href="https://nightwatch-deploy.vercel.app"><img align="right" width="400" src="assets/projects/nightwatch.webp" alt="Nightwatch network overview with availability heatmap and traffic charts"></a>
+<a href="https://nightwatch-deploy.vercel.app"><img align="right" width="340" src="assets/projects/nightwatch.webp" alt="Nightwatch network overview with availability heatmap and traffic charts"></a>
 
 Reconstructs reliable network history from duplicated, late and incomplete telecom readings. Parallel ingestion, deterministic deduplication and incident detection run over a 48-hour replay.
 
@@ -181,16 +181,16 @@ Reconstructs reliable network history from duplicated, late and incomplete telec
 </p>
 
 <p>
-<a href="https://nightwatch-deploy.vercel.app"><img src="assets/links/live-demo.svg" height="30" alt="Nightwatch live demo"></a>
-<a href="https://github.com/taksh1507/Nightwatch"><img src="assets/links/repository.svg" height="30" alt="Nightwatch repository"></a>
-<a href="https://github.com/taksh1507/Nightwatch/actions/workflows/ci.yml"><img src="https://github.com/taksh1507/Nightwatch/actions/workflows/ci.yml/badge.svg" alt="Nightwatch build status"></a>
+<a href="https://nightwatch-deploy.vercel.app"><img src="assets/links/live-demo.svg" height="30" align="middle" alt="Nightwatch live demo"></a>
+<a href="https://github.com/taksh1507/Nightwatch"><img src="assets/links/repository.svg" height="30" align="middle" alt="Nightwatch repository"></a>
+<a href="https://github.com/taksh1507/Nightwatch/actions/workflows/ci.yml"><img src="https://github.com/taksh1507/Nightwatch/actions/workflows/ci.yml/badge.svg" align="middle" alt="Nightwatch build status"></a>
 </p>
 
 <br clear="both">
 
 ### CreditTwin
 
-<a href="https://credittwin.vercel.app/"><img align="right" width="400" src="assets/projects/credittwin.webp" alt="CreditTwin credit health screen with fictional sample data"></a>
+<a href="https://credittwin.vercel.app/"><img align="right" width="340" src="assets/projects/credittwin.webp" alt="CreditTwin credit health screen with fictional sample data"></a>
 
 Tests a credit card payment plan before any money is committed. A deterministic engine checks due dates and cash reserves, then finds the smallest fix for an unsafe plan. The demo uses fictional data.
 
@@ -203,16 +203,16 @@ Tests a credit card payment plan before any money is committed. A deterministic 
 </p>
 
 <p>
-<a href="https://credittwin.vercel.app/"><img src="assets/links/live-demo.svg" height="30" alt="CreditTwin live demo"></a>
-<a href="https://github.com/taksh1507/credittwin"><img src="assets/links/repository.svg" height="30" alt="CreditTwin repository"></a>
-<a href="https://github.com/taksh1507/credittwin/actions/workflows/ci.yml"><img src="https://github.com/taksh1507/credittwin/actions/workflows/ci.yml/badge.svg" alt="CreditTwin build status"></a>
+<a href="https://credittwin.vercel.app/"><img src="assets/links/live-demo.svg" height="30" align="middle" alt="CreditTwin live demo"></a>
+<a href="https://github.com/taksh1507/credittwin"><img src="assets/links/repository.svg" height="30" align="middle" alt="CreditTwin repository"></a>
+<a href="https://github.com/taksh1507/credittwin/actions/workflows/ci.yml"><img src="https://github.com/taksh1507/credittwin/actions/workflows/ci.yml/badge.svg" align="middle" alt="CreditTwin build status"></a>
 </p>
 
 <br clear="both">
 
 ### Secret Guard
 
-<a href="https://github.com/taksh1507/secret-guard"><img align="right" width="400" src="assets/projects/secret-guard.svg" alt="Diagram of files passing through a scanner before reaching Git history"></a>
+<a href="https://github.com/taksh1507/secret-guard"><img align="right" width="340" src="assets/projects/secret-guard.svg" alt="Diagram of files passing through a scanner before reaching Git history"></a>
 
 Catches hardcoded credentials before they reach Git history. A zero-dependency scanner combines pattern rules with entropy detection, and runs as a CLI, pre-commit hook or GitHub Action.
 
@@ -223,16 +223,16 @@ Catches hardcoded credentials before they reach Git history. A zero-dependency s
 </p>
 
 <p>
-<a href="https://pypi.org/project/secret-guard-scan/"><img src="assets/links/pypi.svg" height="30" alt="Secret Guard on PyPI"></a>
-<a href="https://github.com/taksh1507/secret-guard"><img src="assets/links/repository.svg" height="30" alt="Secret Guard repository"></a>
-<a href="https://github.com/taksh1507/secret-guard/actions/workflows/ci.yml"><img src="https://github.com/taksh1507/secret-guard/actions/workflows/ci.yml/badge.svg" alt="Secret Guard build status"></a>
+<a href="https://pypi.org/project/secret-guard-scan/"><img src="assets/links/pypi.svg" height="30" align="middle" alt="Secret Guard on PyPI"></a>
+<a href="https://github.com/taksh1507/secret-guard"><img src="assets/links/repository.svg" height="30" align="middle" alt="Secret Guard repository"></a>
+<a href="https://github.com/taksh1507/secret-guard/actions/workflows/ci.yml"><img src="https://github.com/taksh1507/secret-guard/actions/workflows/ci.yml/badge.svg" align="middle" alt="Secret Guard build status"></a>
 </p>
 
 <br clear="both">
 
 ### LegalEase AI
 
-<a href="https://github.com/taksh1507/LegalEaseAI"><img align="right" width="400" src="assets/projects/legalease-ai.webp" alt="LegalEase AI document upload workspace"></a>
+<a href="https://github.com/taksh1507/LegalEaseAI"><img align="right" width="340" src="assets/projects/legalease-ai.webp" alt="LegalEase AI document upload workspace"></a>
 
 Explains contracts clause by clause and answers follow-up questions. The API rejects AI analysis that quotes text not found in the source document.
 
@@ -245,8 +245,8 @@ Explains contracts clause by clause and answers follow-up questions. The API rej
 </p>
 
 <p>
-<a href="https://github.com/taksh1507/LegalEaseAI"><img src="assets/links/repository.svg" height="30" alt="LegalEase AI repository"></a>
-<a href="https://github.com/taksh1507/LegalEaseAI/actions/workflows/backend-security-tests.yml"><img src="https://github.com/taksh1507/LegalEaseAI/actions/workflows/backend-security-tests.yml/badge.svg" alt="LegalEase AI build status"></a>
+<a href="https://github.com/taksh1507/LegalEaseAI"><img src="assets/links/repository.svg" height="30" align="middle" alt="LegalEase AI repository"></a>
+<a href="https://github.com/taksh1507/LegalEaseAI/actions/workflows/backend-security-tests.yml"><img src="https://github.com/taksh1507/LegalEaseAI/actions/workflows/backend-security-tests.yml/badge.svg" align="middle" alt="LegalEase AI build status"></a>
 </p>
 
 <br clear="both">
